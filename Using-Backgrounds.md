@@ -1,5 +1,5 @@
 Open the ‘Backgrounds’ Application.
-In the Backgrounds Application you have predefined backgrounds which you can directly use.
+In the Backgrounds Application you have pre-defined backgrounds which you can directly use.
 ![BackgroundsApplication](https://github.com/SAP/backgrounds/blob/main/readme_images/Backgrounds_application.png)
 
 If you don’t like them, you can hide them with the command ‘right click’ + ‘hide predefined backgrounds’
@@ -49,7 +49,7 @@ If you like your design and want to set it to your screen, click ‘Set for curr
 You can save this background by clicking ‘Save background’.
 ![SaveScreen](https://github.com/SAP/backgrounds/blob/main/readme_images/Backgrounds_save_user_created_background.gif)
 
-Scroll down and your new background is now under **User-definied backgrounds** With the command ‘right click’ + ‘Delete Background’, you remove your user-definied background.
+Scroll down and your new background is now under **User-definied backgrounds** With the command ‘right click’ + ‘Delete Background’, you remove your user-defined background.
 ![SaveScreen](https://github.com/SAP/backgrounds/blob/main/readme_images/Backgrounds_delete_user_created_background.gif)
 
 
