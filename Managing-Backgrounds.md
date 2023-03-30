@@ -1,6 +1,10 @@
-It is possible to manage the following settings for **Backgrounds:**
-Preference domain: **corp.sap.Backgrounds**
+It is possible to manage the following settings for **Backgrounds**. An example configuration profile is available via the link below:
 
+[Backgrounds macOS configuration profile](https://github.com/SAP/backgrounds/blob/main/application_management/example_profile/Backgrounds.mobileconfig)
+
+Please see below for details on what can be managed:
+
+Preference domain: **corp.sap.Backgrounds**
 
 * Key: **HidePredefinedBackgrounds**
 * Value: true or false
@@ -211,8 +215,3 @@ Description: An optional value that allows to lock the vertical position of the 
 * Value: **A number (float or integer).**
 
 Description: The vertical position of the logo image in percent (%). Starting with 0% at the bottom of the background and ending with 100% at the top. This optional key allows you to specify an initial vertical position for the logo image.
-
-
-An example configuration profile is available via the link below:
-
-[Backgrounds macOS configuration profile](https://github.com/SAP/backgrounds/blob/main/application_management/example_profile/Backgrounds.mobileconfig)
