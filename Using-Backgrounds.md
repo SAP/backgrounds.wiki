@@ -31,7 +31,7 @@ For adjusting the radial gradient type, click on ‘radial’. You can adjust th
 ![RadialHorizontal](https://github.com/SAP/backgrounds/blob/main/readme_images/Backgrounds_change_gradient_radial_horizontal_and_vertical.gif)
 
 
-You have the choice to embed logos or not. You can choose the logo in the dropdown menu. (For more information to embeds logos read our ‘Managing Backgrounds')
+You have the choice to embed logos or not. You can choose the logo in the dropdown menu. (For more information on how to embed logos, please read our [Managing Backgrounds](https://github.com/SAP/backgrounds/wiki/Managing-Backgrounds) wiki page.)
 ![CustomLogo](https://github.com/SAP/backgrounds/blob/main/readme_images/Backgrounds_show_custom_logo.gif)
 
 Make the logo bigger by moving the ‘Logo size button’.
