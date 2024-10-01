@@ -1,56 +1,29 @@
-Open the ‘Backgrounds’ Application.
-In the Backgrounds Application you have pre-defined backgrounds which you can directly use.
-![BackgroundsApplication](https://github.com/SAP/backgrounds/blob/main/readme_images/Backgrounds_application.png)
+### How to create & customize your own background 
 
-If you don’t like them, you can hide them with the command ‘right click’ + ‘hide predefined backgrounds’
-![HidePredefindedBackground](https://github.com/SAP/backgrounds/blob/main/readme_images/Backgrounds_hide_predefined_backgrounds.gif)
+By default, you can choose between different predefined backgrounds. You can either customize them even further or start off with a blank background.
 
-If you want to show the pre-defined backgrounds again with the command ‘right click’ + ‘show predefined backgrounds’ they come back.
-![ShowPredefindedBackground](https://github.com/SAP/backgrounds/blob/main/readme_images/Backgrounds_show_predefined_backgrounds.gif)
+<img src="https://github.com/SAP/backgrounds/blob/main/readme_images/MainWindow.png" width="650">
 
-You can create your own background. Let’s switch to a more colorful background and make them more colorful. You can move the colors by moving the buttons and the gradient will change, which you can see on the left side.
-![MovingButtons](https://github.com/SAP/backgrounds/blob/main/readme_images/Backgrounds_change_gradient_by_moving_the_buttons.gif)
+To hide the predefined backgrounds, **right-click** one of the predefined backgrounds and select **Hide predefined background**.
 
-Easily you can change the gradient by removing a color by simply pull out the color.
-![PullingColours](https://github.com/SAP/backgrounds/blob/main/readme_images/Backgrounds_change_gradient_by_pulling_colors_out.gif)
+When adding a new gradient type, you can choose between linear and radial gradient type.
 
-Let’s choose a new color. You can add a new color, click into this gradient picker and choose a new color. The color picker opens on the left side.
-![PullingColours](https://github.com/SAP/backgrounds/blob/main/readme_images/Backgrounds_change_gradient_by_selecting_new_color.gif)
+* To add a new gradient type, click on the bar at the top right window. A new slider as well as a color picker should appear. Choose a color. Click and drag the slider to see how the background changes. You can add multiple gradients!
+* To remove a gradient, click the slider and drag it off the bar. The slider and its gradient should disappear. 
 
 
-To undo something for example that color you can do it by using the command ‘CMD’ +’Z’ 
-For a redo, use the command ‘Shift’ + ‘CMD’ + ‘Z’
+![GIF](https://github.com/SAP/backgrounds/blob/main/readme_images/RemoveSliderGIF.gif)
 
+* To undo something, press CMD + Z.
+* To redo something, press Shift + CMD + Z.
 
-You can choose between a ‘linear’ or a ‘radial’ gradient type.
-For the linear gradient type, you can change the angle by moving the ‘angle button’.
-![ChangeLinear](https://github.com/SAP/backgrounds/blob/main/readme_images/Backgrounds_change_gradient_linear_angle.gif)
+### How to embed your logo
 
+To learn how to embed your own logo, check [Managing _Backgrounds_](https://github.com/SAP/backgrounds/wiki/Managing-Backgrounds).
 
-For adjusting the radial gradient type, click on ‘radial’. You can adjust the ‘horizontal position’ and ‘vertical position’ by moving the buttons.
-![RadialHorizontal](https://github.com/SAP/backgrounds/blob/main/readme_images/Backgrounds_change_gradient_radial_horizontal_and_vertical.gif)
+### How to save & set your background
 
+* To apply the background to your screen, simply click **Set for current screen** at the bottom right of the window. If you have more than one screen connected, click **Set for all screens**.
+* To save the background you've just created, click **Save Background** at the bottom left of the window.
 
-You have the choice to embed logos or not. You can choose the logo in the dropdown menu. (For more information on how to embed logos, please read our [Managing Backgrounds](https://github.com/SAP/backgrounds/wiki/Managing-Backgrounds) wiki page.)
-![CustomLogo](https://github.com/SAP/backgrounds/blob/main/readme_images/Backgrounds_show_custom_logo.gif)
-
-Make the logo bigger by moving the ‘Logo size button’.
-![ResizeLogo](https://github.com/SAP/backgrounds/blob/main/readme_images/Backgrounds_resize_custom_logo.gif)
-
-Change ‘Horizontal position’
-![HorizintallyLogo](https://github.com/SAP/backgrounds/blob/main/readme_images/Backgrounds_move_custom_logo_horizontally.gif)
-
-Or ‘Vertical position’ by moving around the buttons.
-![VerticalLogo](https://github.com/SAP/backgrounds/blob/main/readme_images/Backgrounds_move_custom_logo_vertically.gif)
-
-If you like your design and want to set it to your screen, click ‘Set for current screen’. If you have more screens, you can set it for all screens, by clicking ‘Set for all screens’.
-![SetCurrentScreen](https://github.com/SAP/backgrounds/blob/main/readme_images/Backgrounds_set_for_current_screen.gif)
-
-You can save this background by clicking ‘Save background’.
-![SaveScreen](https://github.com/SAP/backgrounds/blob/main/readme_images/Backgrounds_save_user_created_background.gif)
-
-Scroll down and your new background is now under **User-definied backgrounds** With the command ‘right click’ + ‘Delete Background’, you remove your user-defined background.
-![SaveScreen](https://github.com/SAP/backgrounds/blob/main/readme_images/Backgrounds_delete_user_created_background.gif)
-
-
-Have fun trying out new backgrounds for your screens!
+* To delete a saved background, simply right-click the background you want to delete and select **Delete Background**.
