@@ -1,2 +1,4 @@
-1. Download Backgrounds.
-2. Copy `Backgrounds.app` to to the `Applications` folder on your Mac.
+1. Download _Icons_.
+2. When launching the application you should see the following window:
+
+<img src="https://github.com/SAP/backgrounds/blob/main/readme_images/MainWindow.png" width="650">
