@@ -23,7 +23,7 @@ To learn how to embed your own logo, check [Managing _Backgrounds_](https://gith
 
 ### How to save & set your background
 
-* To apply the background to your screen, simply click **Set for current screen** at the bottom right of the window. If you have more than one screen connected, click **Set for all screens**.
+* To set the background to your screen, simply click **Set for current screen** at the bottom right of the window. If you have more than one screen connected, click **Set for all screens**.
 * To save the background you've just created, click **Save Background** at the bottom left of the window.
 
 * To delete a saved background, simply right-click the background you want to delete and select **Delete Background**.
