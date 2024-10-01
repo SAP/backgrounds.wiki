@@ -1,3 +1,5 @@
-Remove the following file from your Mac:
+1. To uninstall _Backgrounds_, open **Finder**.
+2. Go to **Applications** > **Backgrounds.app**.
+3. Right-click _Backgrounds_ and select **Move to Trash**.
 
-• `/Applications/Backgrounds.app`
+<img src="https://github.com/SAP/backgrounds/blob/main/readme_images/RemoveBackgroundsApp.png" width="650">
