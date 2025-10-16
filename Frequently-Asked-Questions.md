@@ -1,3 +1,7 @@
+<img src="https://github.com/SAP/backgrounds/blob/main/readme_images/backgrounds_banner_github.png" width="879"><br/>
+
+<br/>
+
 ### How do I use Backgrounds from the command line?
 
 Backgrounds supports command line use.
