@@ -1,4 +1,6 @@
-![BackgroundsBanner](https://github.com/SAP/backgrounds/blob/main/readme_images/banner_backgrounds.gif)
+<img src="https://github.com/SAP/backgrounds/blob/main/readme_images/backgrounds_banner_github.png" width="879"><br/>
+
+<br/>
 
 Welcome to the Backgrounds wiki! Please see the links below for assistance with the following topics:
 
