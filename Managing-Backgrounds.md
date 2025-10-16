@@ -1,3 +1,7 @@
+<img src="https://github.com/SAP/backgrounds/blob/main/readme_images/backgrounds_banner_github.png" width="879"><br/>
+
+<br/>
+
 It is possible to manage the following settings for **Backgrounds**. An example configuration profile is available via the link below:
 
 [Backgrounds macOS configuration profile](https://github.com/SAP/backgrounds/blob/main/application_management/example_profile/Backgrounds.mobileconfig)
