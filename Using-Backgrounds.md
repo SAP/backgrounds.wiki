@@ -1,3 +1,7 @@
+<img src="https://github.com/SAP/backgrounds/blob/main/readme_images/backgrounds_banner_github.png" width="879"><br/>
+
+<br/>
+
 ### How to create & customize your own background 
 
 By default, you can choose between different predefined backgrounds. You can either customize them even further or start off with a blank background.
