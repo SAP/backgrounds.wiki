@@ -2,7 +2,7 @@
 
 <br/>
 
-## How to create & customize your own background 
+## How to create your own background 
 
 By default, you can choose between different predefined backgrounds. You can either customize them even further or start off with a blank background.
 
