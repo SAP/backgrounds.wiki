@@ -130,6 +130,29 @@ value:	a boolean
 
 Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
 
-<a name="LogoImages"/>
+<a name="PredefinedBackgrounds"/>
+
+---------------------------------------------------------------------------
+```
+key:	PredefinedBackgrounds
+value:	an array of dictionaries
+```
+
+This key allows to overwrite the predefined backgrounds included in the application, so administrators can define their own set of predefined backgrounds. The following keys are supported in a dictionary:
+
+[BackgroundName](#BackgroundName)    
+[GradientAngle](#GradientAngle)    
+[GradientColors](#GradientColors)    
+[GradientLocations](#GradientLocations)    
+[GradientXPosition](#GradientXPosition)    
+[GradientYPosition](#GradientYPosition)    
+[LogoName](#LogoName)    
+[LogoName](#LogoName)    
+[LogoSize](#LogoSize)    
+[LogoXPosition](#LogoXPosition)    
+[LogoYPosition](#LogoYPosition)    
+[RadialGradient](#RadialGradient)    
+
+<a name="BackgroundName"/>
 
 ---------------------------------------------------------------------------
