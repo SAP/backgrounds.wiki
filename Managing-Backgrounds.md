@@ -43,3 +43,93 @@ This key allows to specify logos that then can be embedded into the background i
 <a name="LogoData"/>
 
 ---------------------------------------------------------------------------
+```
+key:	LogoData
+value:	Base64 encoded image data
+```
+
+To get this data from an existing image file, you could use the Terminal and then do something like `base64 -b 52 -i <path to file>`. The output can be used as value for this key. If `LogoPath` is also defined, it would be evaluated first and only if it returns no valid image data, `LogoData would be used.
+
+<a name="LogoName"/>
+
+---------------------------------------------------------------------------
+```
+key:	LogoName
+value:	a string
+```
+
+This string specifies the logo name. This name is shown in the app's logo menu and must be unique.
+
+<a name="LogoPath"/>
+
+---------------------------------------------------------------------------
+```
+key:	LogoPath
+value:	a string
+```
+
+Specifies the path to an image file. Alternatively the logo can also be embedded in the configuration profile. Then use the key `LogoData` instead. If both, `LogoPath` and `LogoData` are specified, `LogoPath` is evaluated first and if no valid image file is found, `LogoData is used.
+
+<a name="LogoSize"/>
+
+---------------------------------------------------------------------------
+```
+key:	LogoSize
+value:	a number (float or integer)
+```
+
+Specifies the size of the logo image in percent (%) of the size of the background image. This optional key allows you to specify an initial size for the logo image.
+
+<a name="LogoSizeLocked"/>
+
+---------------------------------------------------------------------------
+```
+key:	LogoSizeLocked
+value:	a boolean
+```
+
+Allows to lock the size of the logo image. If set to `true`, the size specified using the `LogoSize` key, cannot be changed by a user anymore. The logo size slider will be disabled. So if you want to make sure your logo is used in a specific size, specify the size and then lock it using this key.
+
+<a name="LogoXPosition"/>
+
+---------------------------------------------------------------------------
+```
+key:	LogoXPosition
+value:	a number (float or integer)
+```
+
+Specifies the horizontal position of the logo image in percent (%). Starting with 0% at the left side of the background and ending with 100% at the right side. This optional key allows you to specify an initial horizontal position for the logo image.
+
+<a name="LogoXPositionLocked"/>
+
+---------------------------------------------------------------------------
+```
+key:	LogoXPositionLocked
+value:	a boolean
+```
+
+Allows to lock the horizontal position of the logo image. If set to true, the position specified using the `LogoXPosition` key, cannot be changed by a user anymore. The logo horizontal position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked keys.
+
+<a name="LogoYPosition"/>
+
+---------------------------------------------------------------------------
+```
+key:	LogoYPosition
+value:	a number (float or integer)
+```
+
+Specifies the vertical position of the logo image in percent (%). Starting with 0% at the bottom of the background and ending with 100% at the top. This optional key allows you to specify an initial vertical position for the logo image.
+
+<a name="LogoYPositionLocked"/>
+
+---------------------------------------------------------------------------
+```
+key:	LogoYPositionLocked
+value:	a boolean
+```
+
+Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+
+<a name="LogoImages"/>
+
+---------------------------------------------------------------------------
