@@ -139,7 +139,7 @@ key:	LogoXPosition
 value:	a number (float or integer)
 ```
 
-Specifies the horizontal position of the logo image in percent (%). Starting with 0% at the left side of the background and ending with 100% at the right side. This optional key allows you to specify an initial horizontal position for the logo image.
+Specifies the horizontal position of the logo image in percent (%). Starting with `0` percent at the left side of the background and ending with `100` percent at the right side. This optional key allows you to specify an initial horizontal position for the logo image.
 
 <a name="LogoXPositionLocked"/>
 
@@ -159,7 +159,7 @@ key:	LogoYPosition
 value:	a number (float or integer)
 ```
 
-Specifies the vertical position of the logo image in percent (%). Starting with 0% at the bottom of the background and ending with 100% at the top. This optional key allows you to specify an initial vertical position for the logo image.
+Specifies the vertical position of the logo image in percent (%). Starting with `0` percent at the bottom of the background and ending with `100` percent at the top. This optional key allows you to specify an initial vertical position for the logo image.
 
 <a name="LogoYPositionLocked"/>
 
@@ -240,100 +240,100 @@ Here's how the general structure should look like:
 ---------------------------------------------------------------------------
 ```
 key:	BackgroundName
-value:	a boolean
+value:	a string
 ```
 
-Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+Specifies the name of the background. This key is optional but must be used if the app should be used from the command line. If the name is not specified, the background does not show up if using the `--listBackgrounds argument.
 
 <a name="GradientAngle"/>
 
 ---------------------------------------------------------------------------
 ```
 key:	GradientAngle
-value:	a boolean
+value:	a number (float or integer)
 ```
 
-Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+Specifies the angle of a linear gradient.
 
 <a name="GradientColors"/>
 
 ---------------------------------------------------------------------------
 ```
 key:	GradientColors
-value:	a boolean
+value:	an array of numbers (integer)
 ```
 
-Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+Specifies the colors of the gradient. Each number is the integer representation of the rgb value. So if you have e.g. a color like this: R: 250 G: 145 B: 0. This would be FA 91 00 in hex and FA 91 00 converted to decimal would be 16421120.
 
 <a name="GradientLocations"/>
 
 ---------------------------------------------------------------------------
 ```
 key:	GradientLocations
-value:	a boolean
+value:	an array of numbers (float or integer)
 ```
 
-Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+Specifies the locations of the colors (configured using the `GradientColors` key).
 
 <a name="GradientXPosition"/>
 
 ---------------------------------------------------------------------------
 ```
 key:	GradientXPosition
-value:	a boolean
+value:	a number (float or integer)
 ```
 
-Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+Specifies the vertical center position of a radial gradient, Starting with `-1` at the bottom of the background and ending with `1` at the top.
 
 <a name="GradientYPosition"/>
 
 ---------------------------------------------------------------------------
 ```
 key:	GradientYPosition
-value:	a boolean
+value:	a number (float or integer)
 ```
 
-Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+Specifies the horizontal center position of a radial gradient, Starting with `-1` at the left side of the background and ending with `1 at the right side.
 
 <a name="LogoName"/>
 
 ---------------------------------------------------------------------------
 ```
 key:	LogoName
-value:	a boolean
+value:	a string
 ```
 
-Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+Specifies the name of the logo image to embed into the background image. The logo must be configured using the [LogoImages](#LogoImages) key. If the logo is not configured or the configured logo image does not exist, the app displays a small caution symbol instead of the logo image.
 
 <a name="LogoSize"/>
 
 ---------------------------------------------------------------------------
 ```
 key:	LogoSize
-value:	a boolean
+value:	a number (float or integer)
 ```
 
-Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+Specifies the size of the logo image in percent (%) of the size of the background image. This key overwrites the (fixed) size of the logo image, configured for the logo in `LogoImages`.
 
 <a name="LogoXPosition"/>
 
 ---------------------------------------------------------------------------
 ```
 key:	LogoXPosition
-value:	a boolean
+value:	a number (float or integer)
 ```
 
-Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+Specifies the horizontal position of the logo image in percent (%). Starting with `0` percent at the left side of the background and ending with `100` percent at the right side. This key overwrites the (fixed) position of the logo image, configured for the logo in `LogoImages`.
 
 <a name="LogoYPosition"/>
 
 ---------------------------------------------------------------------------
 ```
 key:	LogoYPosition
-value:	a boolean
+value:	a number (float or integer)
 ```
 
-Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+Specifies the vertical position of the logo image in percent (%). Starting with `0` percent at the bottom of the background and ending with `100` percent at the top. This key overwrites the (fixed) position of the logo image, configured for the logo in `LogoImages`.
 
 <a name="RadialGradient"/>
 
@@ -343,6 +343,6 @@ key:	RadialGradient
 value:	a boolean
 ```
 
-Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+If set to `true` it specifies a radial gradient, or a linear gradient if set to `false` (or if not set).
 
 
