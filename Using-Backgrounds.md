@@ -2,7 +2,7 @@
 
 <br/>
 
-### How to create & customize your own background 
+## How to create & customize your own background 
 
 By default, you can choose between different predefined backgrounds. You can either customize them even further or start off with a blank background.
 
@@ -23,13 +23,13 @@ When adding a new gradient type, you can choose between linear and radial gradie
 
 <br/>
 
-### How to embed your logo
+## How to embed your logo
 
 To learn how to embed your own logo, check [Managing _Backgrounds_](https://github.com/SAP/backgrounds/wiki/Managing-Backgrounds).
 
 <br/>
 
-### How to save & set your background
+## How to save & set your background
 
 * To set the background for your screen, simply click **Set for current screen** at the bottom right of the window. If you have more than one screen connected, click **Set for all screens**.
 * To save the background you've just created, click **Save Background** at the bottom left of the window.
