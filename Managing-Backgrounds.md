@@ -202,35 +202,35 @@ Here's how the general structure should look like:
 <array> 
 
    <dict>
-        <key>BackgroundName</key>
-        <string>From gold to blue</string>
-        <key>GradientColors</key>
-        <array>
-            <integer>15772416</integer>
-            <integer>11051840</integer>
-            <integer>6265727</integer>
-            <integer>36819</integer>
-        </array>
-        <key>GradientLocations</key>
-        <array>
-            <real>0</real>
-            <real>0.33</real>
-            <real>0.66</real>
-            <real>1</real>
-        </array>
-        <key>GradientAngle</key>
-        <integer>0</integer>
-        <key>LogoName</key>
-        <string>My Logo</string>
-        <key>LogoSize</key>
-        <real>50</real>
-        <key>LogoXPosition</key>
-        <real>50</real>
-        <key>LogoYPosition</key>
-        <real>50</real>
-        <key>RadialGradient</key>
-        <false/>
-    </dict>
+       <key>BackgroundName</key>
+       <string>From gold to blue</string>
+       <key>GradientColors</key>
+       <array>
+          <integer>15772416</integer>
+          <integer>11051840</integer>
+          <integer>6265727</integer>
+          <integer>36819</integer>
+       </array>
+       <key>GradientLocations</key>
+       <array>
+          <real>0</real>
+          <real>0.33</real>
+          <real>0.66</real>
+          <real>1</real>
+       </array>
+       <key>GradientAngle</key>
+       <integer>0</integer>
+       <key>LogoName</key>
+       <string>My Logo</string>
+       <key>LogoSize</key>
+       <real>50</real>
+       <key>LogoXPosition</key>
+       <real>50</real>
+       <key>LogoYPosition</key>
+       <real>50</real>
+       <key>RadialGradient</key>
+      <false/>
+   </dict>
 
 </array>
 
