@@ -6,16 +6,23 @@
 
 Backgrounds supports command line use.
 
+<br/>
+
 `--listBackgrounds` 
 Print the names of all available backgrounds.
 
 ```
-/Applications/Backgrounds.app/Contents/MacOS/Backgrounds --listBackgrounds 
+/Applications/Backgrounds.app/Contents/MacOS/Backgrounds --listBackgrounds
+From light gray to dark gray
+From light gray to dark gray 2 
+From gold to blue 
+From gold to purple 
+From gold to orange 
+From gold to green
+Just gray
 ```
 
-It will return a list of available predefined backgrounds like this:
-
-![CommandLine](https://github.com/SAP/backgrounds/blob/main/readme_images/Banner_creation_via_command_line.gif)
+<br/>
 
 `--setBackground <name>`
 Set the Desktop to the predefined background with the given name. The predefined backgrounds may be found in the Predefined.plist inside the Resources folder of the Backgrounds app or may be deployed via configuration profile.
@@ -29,9 +36,9 @@ For example:
 ```
 /Applications/Backgrounds.app/Contents/MacOS/Backgrounds --setBackground "From light gray to dark gray"
 ``` 
-Would set the background with name From light gray to dark gray.
+Would set the background with name `From light gray to dark gray`.
 
-![CommandLine](https://github.com/SAP/backgrounds/blob/main/readme_images/command_line_set_background.png)
+<br/>
 
 `--allScreens`
 Set the Desktop picture as background for all attached screens, instead of just for the main screen.
