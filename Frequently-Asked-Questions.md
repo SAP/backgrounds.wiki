@@ -2,7 +2,7 @@
 
 <br/>
 
-### How do I use Backgrounds from the command line?
+## How do I use Backgrounds from the command line?
 
 Backgrounds supports command line use.
 
@@ -50,11 +50,11 @@ For assistance, please run the following command to display all available option
 ```
 ![CommandLine](https://github.com/SAP/backgrounds/blob/main/readme_images/command_line_options.png)
 
-### Is it possible to have more screens with different ratio, to use Backgrounds?
+<br/>
 
-The issue is, that macOS does not remember for which screen you set a desktop picture. As soon as you add or remove a display, the desktop picture moves to another screen. So if you have screens with different aspect ratio, you notice borders on top/bottom or left/right of the picture. This has nothing to do with our app but is an issue introduced in macOS 13. In our case review with Apple we have been told that this will not be fixed anymore in macOS 13 but a fix is scheduled for the next major macOS version. 
+## Is it possible to have more screens with different ratio, to use Backgrounds?
 
-**Note:**
+The issue is, that macOS does not remember for which screen you set a desktop picture. As soon as you add or remove a display, the desktop picture moves to another screen. So if you have screens with different aspect ratio, you notice borders on top/bottom or left/right of the picture. This has nothing to do with our app but is an issue introduced in macOS 13. In our case review with Apple we have been told that  a fix is scheduled for the next major macOS version. 
 
-* We agreed that we can mention this issue on our GitHub page but without our feedback id. 
-* We also agreed that we can encourage people to open feedback for this with Apple.
+>[!NOTE]
+>We agreed that we can mention this issue on our GitHub page but without our feedback id. We also agreed that we can encourage people to open feedback for this with Apple.
