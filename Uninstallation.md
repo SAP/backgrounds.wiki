@@ -6,4 +6,4 @@
 2. Go to **Applications** > **Backgrounds.app**.
 3. Right-click _Backgrounds_ and select **Move to Trash**.
 
-<img src="https://github.com/SAP/backgrounds/blob/main/readme_images/RemoveBackgroundsApp.png" width="650">
+<img src="https://github.com/SAP/backgrounds/blob/main/readme_images/RemoveBackgroundsApp.png" width="983">
