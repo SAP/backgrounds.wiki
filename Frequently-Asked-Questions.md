@@ -43,12 +43,13 @@ Would set the background with name `From light gray to dark gray`.
 `--allScreens`
 Set the Desktop picture as background for all attached screens, instead of just for the main screen.
 
-You use the `--allScreens` argument to set it for all attached screens. So if we stick to the previous example,to the the background with name From light gray to dark gray for all screens. Use:
+You use the `--allScreens` argument to set it for all attached screens. So if we stick to the previous example, to set the background with name `From light gray to dark gray` for all screens, use:
 
-```/Applications/Backgrounds.app/Contents/MacOS/Backgrounds --setBackground "From light gray to dark gray" --allScreens 
+```
+/Applications/Backgrounds.app/Contents/MacOS/Backgrounds --setBackground "From light gray to dark gray" --allScreens 
 ```
 
-![CommandLine](https://github.com/SAP/backgrounds/blob/main/readme_images/command_line_all_screens.png)
+<br/>
 
 For assistance, please run the following command to display all available options:
 
