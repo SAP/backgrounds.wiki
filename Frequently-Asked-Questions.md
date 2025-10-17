@@ -59,19 +59,19 @@ For assistance, please run the following command to display all available option
 Usage: Backgrounds --listBackgrounds
        Backgrounds --setBackground ‹name> [--allScreens]
 
-       --listBackgrounds      Print the names of all available backgrounds.
+   --listBackgrounds          Print the names of all available backgrounds.
 
-       --setBackground <name> Set the Desktop to the predefined background 
+   --setBackground <name>     Set the Desktop to the predefined background 
                               with the given name. The predefined backgrounds 
                               may be found in the Predefined. plist inside 
                               the Resources folder of the Backgrounds app
                               or may be deployed via configuration profile.
 
-       --allscreens           Set the Desktop picture as background for all 
+   --allscreens               Set the Desktop picture as background for all 
                               attached screens, instead of just for the
                               main screen.
 
-       --help                 Shows this help.
+   --help                     Shows this help.
 ```
 
 <br/>
