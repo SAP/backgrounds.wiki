@@ -40,6 +40,47 @@ This key allows to specify logos that then can be embedded into the background i
 [LogoYPosition](#LogoYPosition)    
 [LogoYPositionLocked](#LogoYPositionLocked)    
 
+<br/>
+
+Here's how the general structure should look like:
+
+```
+<key>LogoImages</key>
+<array>
+
+   <dict>
+      <key>LogoName</key>
+      <string>My Logo</string>
+      <key>LogoPath</key>
+      <string>/Library/Application Support/Backgrounds/my_logo.pdf</string>
+      <key>LogoSize</key>
+      <integer>20</integer>
+      <key>LogoSizeLocked</key>
+      <true/>
+      <key>LogoXPosition</key>
+      <integer>50</integer>
+      <key>LogoXPositionLocked</key>
+      <true/>
+      <key>LogoYPosition</key>
+      <integer>50</integer>
+      <key>LogoYPositionLocked</key>
+      <true/>
+   </dict>
+
+   <dict>
+      <key>LogoName</key>
+      <string>My other logo</string>
+      <key>LogoData</key>
+      <data>
+         …
+      </data>
+      <key>LogoSize</key>
+      <integer>50</integer>
+   </dict>
+
+</array>
+```
+
 <a name="LogoData"/>
 
 ---------------------------------------------------------------------------
