@@ -239,3 +239,121 @@ Here's how the general structure should look like:
 <a name="BackgroundName"/>
 
 ---------------------------------------------------------------------------
+```
+key:	LogoYPositionLocked
+value:	a boolean
+```
+
+Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+
+<a name="PredefinedBackgrounds"/>
+
+---------------------------------------------------------------------------
+```
+key:	LogoYPositionLocked
+value:	a boolean
+```
+
+Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+
+<a name="PredefinedBackgrounds"/>
+
+---------------------------------------------------------------------------
+```
+key:	LogoYPositionLocked
+value:	a boolean
+```
+
+Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+
+<a name="PredefinedBackgrounds"/>
+
+---------------------------------------------------------------------------
+```
+key:	LogoYPositionLocked
+value:	a boolean
+```
+
+Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+
+<a name="PredefinedBackgrounds"/>
+
+---------------------------------------------------------------------------
+```
+key:	LogoYPositionLocked
+value:	a boolean
+```
+
+Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+
+<a name="PredefinedBackgrounds"/>
+
+---------------------------------------------------------------------------
+```
+key:	LogoYPositionLocked
+value:	a boolean
+```
+
+Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+
+<a name="PredefinedBackgrounds"/>
+
+---------------------------------------------------------------------------
+```
+key:	LogoYPositionLocked
+value:	a boolean
+```
+
+Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+
+<a name="PredefinedBackgrounds"/>
+
+---------------------------------------------------------------------------
+```
+key:	LogoYPositionLocked
+value:	a boolean
+```
+
+Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+
+<a name="PredefinedBackgrounds"/>
+
+---------------------------------------------------------------------------
+```
+key:	LogoYPositionLocked
+value:	a boolean
+```
+
+Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+
+<a name="PredefinedBackgrounds"/>
+
+---------------------------------------------------------------------------
+```
+key:	LogoYPositionLocked
+value:	a boolean
+```
+
+Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+
+<a name="PredefinedBackgrounds"/>
+
+---------------------------------------------------------------------------
+```
+key:	LogoYPositionLocked
+value:	a boolean
+```
+
+Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+
+<a name="PredefinedBackgrounds"/>
+
+---------------------------------------------------------------------------
+```
+key:	LogoYPositionLocked
+value:	a boolean
+```
+
+Allows to lock the vertical position of the logo image. If set to true, the position specified using the `LogoYPosition` key, cannot be changed by a user anymore. The logo vertical position slider will be disabled. So if you want to make sure your logo is displayed on a specific position of the background image, specify the position (using the `LogoXPosition` and `LogoYPosition` keys) and then lock the position using the `LogoXPositionLocked` and `LogoXPositionLocked` keys.
+
+
