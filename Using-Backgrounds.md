@@ -18,8 +18,8 @@ When adding a new gradient type, you can choose between linear and radial gradie
 
 ![GIF](https://github.com/SAP/backgrounds/blob/main/readme_images/RemoveSliderGIF.gif)
 
-* To undo something, press CMD + Z.
-* To redo something, press Shift + CMD + Z.
+* To undo something, press **CMD + Z**.
+* To redo something, press **Shift + CMD + Z**.
 
 <br/>
 
