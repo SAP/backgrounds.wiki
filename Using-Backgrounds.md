@@ -14,10 +14,6 @@ When adding a new gradient type, you can choose between linear and radial gradie
 
 * To add a new gradient type, click on the bar at the top right window. A new slider as well as a color picker should appear. Choose a color. Click and drag the slider to see how the background changes. You can add multiple gradients!
 * To remove a gradient, click the slider and drag it off the bar. The slider and its gradient should disappear. 
-
-
-![GIF](https://github.com/SAP/backgrounds/blob/main/readme_images/RemoveSliderGIF.gif)
-
 * To undo something, press **CMD + Z**.
 * To redo something, press **Shift + CMD + Z**.
 
